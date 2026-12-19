@@ -5,10 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Milasha Beauty™</title>
   <style>
+    * {
+      box-sizing: border-box;
+    }
     body {
-      font-family: Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
       background: #faf7f5;
-      color: #222;
+      color: #1a1a1a;
       display: flex;
       justify-content: center;
       padding: 40px 16px;
@@ -20,58 +23,169 @@
       text-align: center;
     }
     .logo {
-      max-width: 120px;
+      max-width: 110px;
       height: auto;
-      margin-bottom: 16px;
+      margin: 0 auto 14px auto;
       display: block;
-      margin-left: auto;
-      margin-right: auto;
     }
-    h1 {
-      font-size: 24px;
-      margin-bottom: 6px;
-      letter-spacing: 1px;
+    .brand-title {
+      margin: 0 0 6px 0;
+      line-height: 1.1;
     }
-    h1 sup {
-      font-size: 13px;
-      font-weight: normal;
+    .brand-main {
+      display: block;
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+    .brand-sub {
+      display: block;
+      font-size: 20px; /* Exact 2/3 of 30px */
+      font-weight: 400;
+      letter-spacing: 3px;
+      margin-top: 2px;
+    }
+    .brand-sub sup {
+      font-size: 11px;
+      letter-spacing: 0;
       margin-left: 2px;
     }
-    p {
-      font-size: 14px;
+    .tagline {
+      font-size: 13px;
       color: #666;
-      margin-bottom: 24px;
+      margin: 0 0 26px 0;
+      letter-spacing: 0.3px;
     }
+
+    /* Main Action Cards */
     a.btn {
-      display: block;
-      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 15px 18px;
       margin: 12px 0;
       background: #111;
       color: #fff;
       text-decoration: none;
-      border-radius: 8px;
-      font-weight: bold;
-      font-size: 15px;
+      border-radius: 14px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     }
-    a.btn.wa { background: #1e8e3e; }
-    a.btn:hover { opacity: 0.9; }
+    a.btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+      opacity: 0.96;
+    }
+    a.btn.wa {
+      background: #1e8e3e;
+    }
+    .btn-title {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+    .btn-sub {
+      font-size: 11.5px;
+      font-weight: 400;
+      opacity: 0.85;
+      margin-top: 3px;
+    }
+
+    /* Mini Social Tiles (X, YouTube, LinkedIn) */
+    .social-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #888;
+      margin: 26px 0 10px 0;
+      font-weight: 600;
+    }
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    a.tile {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 6px;
+      background: #fff;
+      color: #111;
+      text-decoration: none;
+      border-radius: 12px;
+      border: 1.5px solid #e5e0dc;
+      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    a.tile:hover {
+      transform: translateY(-2px);
+      border-color: #111;
+      background: #111;
+      color: #fff;
+    }
+    .tile-icon {
+      font-size: 18px;
+      margin-bottom: 4px;
+      font-weight: 800;
+    }
+    .tile-text {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+
     footer {
-      margin-top: 28px;
-      font-size: 12px;
+      margin-top: 30px;
+      font-size: 11.5px;
       color: #888;
     }
   </style>
 </head>
 <body>
   <div class="card">
+    <!-- Logo image: yahan MILASHA ke upar logo lagega -->
     <img src="logo.png" alt="Milasha Beauty Logo" class="logo" />
 
-    <h1>MILASHA BEAUTY<sup>™</sup></h1>
-    <p>Gentle, pH-balanced daily skincare</p>
+    <h1 class="brand-title">
+      <span class="brand-main">MILASHA</span>
+      <span class="brand-sub">BEAUTY<sup>™</sup></span>
+    </h1>
+    <p class="tagline">Gentle, pH-balanced daily skincare ✨</p>
 
-    <a class="btn wa" href="https://wa.me/918640025274?text=Hi%20Milasha%20Beauty!%20I%20scanned%20the%20QR%20on%20my%20box." target="_blank">💬 Order / Support on WhatsApp</a>
-    <a class="btn" href="https://www.amazon.in/l/27943762031?me=A1AOSXXJKIHLPU&tag=ShopReferral_4ea5eaea-2cef-4ee7-a92f-47b40bc9809c&ref=ls_srb_sn" target="_blank">🛒 Shop on Amazon</a>
-    <a class="btn" href="https://www.instagram.com/" target="_blank">📸 Follow on Instagram</a>
+    <!-- Main Buttons -->
+    <a class="btn wa" href="https://wa.me/918640025274?text=Hi%20Milasha%20Beauty!%20I%20scanned%20the%20QR%20on%20my%20box." target="_blank">
+      <span class="btn-title">💬 Slide into Our WhatsApp</span>
+      <span class="btn-sub">Skin doubts, orders &amp; real talk — no bots</span>
+    </a>
+
+    <a class="btn" href="https://www.amazon.in/l/27943762031?me=A1AOSXXJKIHLPU&tag=ShopReferral_4ea5eaea-2cef-4ee7-a92f-47b40bc9809c&ref=ls_srb_sn" target="_blank">
+      <span class="btn-title">🛒 Add to Cart Your Glow</span>
+      <span class="btn-sub">Shop official store on Amazon</span>
+    </a>
+
+    <a class="btn" href="https://www.instagram.com/" target="_blank">
+      <span class="btn-title">📸 Come Vibe on the Gram</span>
+      <span class="btn-sub">Routines, skin facts &amp; BTS drops</span>
+    </a>
+
+    <!-- Secondary Social Tiles -->
+    <div class="social-label">More Places to Hang Out</div>
+    <div class="social-grid">
+      <a class="tile" href="https://x.com/" target="_blank">
+        <span class="tile-icon">𝕏</span>
+        <span class="tile-text">Hot Takes</span>
+      </a>
+      <a class="tile" href="https://www.youtube.com/" target="_blank">
+        <span class="tile-icon">▶</span>
+        <span class="tile-text">Watch &amp; Glow</span>
+      </a>
+      <a class="tile" href="https://www.linkedin.com/" target="_blank">
+        <span class="tile-icon">in</span>
+        <span class="tile-text">Brand Lore</span>
+      </a>
+    </div>
 
     <footer>© Milasha Beauty™</footer>
   </div>
