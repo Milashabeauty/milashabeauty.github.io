@@ -4,6 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Milasha Beauty™</title>
+  <!-- Premium Calligraphy / Editorial Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
   <style>
     * {
       box-sizing: border-box;
@@ -29,7 +33,7 @@
       display: block;
     }
     .brand-title {
-      margin: 0 0 6px 0;
+      margin: 0;
       line-height: 1.1;
     }
     .brand-main {
@@ -52,11 +56,27 @@
       letter-spacing: 3px;
       margin-top: 2px;
     }
+
+    /* Luxury Calligraphy Tagline */
+    .tagline-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 14px 0 28px 0;
+    }
+    .tagline-line {
+      height: 1px;
+      width: 28px;
+      background: #b8a99a;
+    }
     .tagline {
-      font-size: 13px;
-      color: #666;
-      margin: 0 0 26px 0;
-      letter-spacing: 0.3px;
+      font-family: 'Alex Brush', cursive;
+      font-size: 28px;
+      color: #3d3129;
+      margin: 0;
+      line-height: 1.2;
+      letter-spacing: 0.5px;
     }
 
     /* Main Action Cards */
@@ -153,7 +173,12 @@
       <span class="brand-main">MILASHA<sup>™</sup></span>
       <span class="brand-sub">BEAUTY</span>
     </h1>
-    <p class="tagline">Gentle, pH-balanced daily skincare ✨</p>
+
+    <div class="tagline-wrap">
+      <span class="tagline-line"></span>
+      <p class="tagline">Claim Your Glam</p>
+      <span class="tagline-line"></span>
+    </div>
 
     <!-- Main Buttons -->
     <a class="btn wa" href="https://wa.me/918640025274?text=Hi%20Milasha%20Beauty!%20I%20scanned%20the%20QR%20on%20my%20box." target="_blank">
